@@ -20,7 +20,9 @@
 <body>
     <nav class="navbar">
       <div class="nav-left">
-     <img src="../images/logo.png" alt="Logo" class="logo" />
+     <a href="../index.html">
+       <img src="../images/logo.png" alt="Logo" class="logo" />
+     </a>
 
      <div class="availability">
         <span class="status-dot"></span>
@@ -40,7 +42,6 @@
 
   <a href="projects.html" class="pd-back">&#8592; Back to Projects</a>
 
-  <!-- HERO -->
   <header class="pd-hero">
     <div class="pd-hero-text">
       <p class="pd-category">UX/UI Design</p>
@@ -56,7 +57,6 @@
         <span class="pd-tag">Figma</span>
       </div>
 
-      <a href="hungryhuskies-design.html" class="pd-cta">View Full Design &#8599;</a>
     </div>
 
     <div class="pd-hero-visual">
@@ -64,7 +64,6 @@
     </div>
   </header>
 
-  <!-- 01 PROJECT OVERVIEW -->
   <section class="pd-section">
     <div class="pd-section-head">
       <p class="pd-num">01</p>
@@ -89,35 +88,65 @@
     </div>
   </section>
 
-  <!-- 02 DESIGN PREVIEW -->
-  <section class="pd-section stacked" id="design-preview">
+  <section class="pd-section stacked" id="full-design">
     <div class="pd-section-head">
       <p class="pd-num">02</p>
-      <h2 class="pd-heading">Design<br>Preview</h2>
+      <h2 class="pd-heading">Full<br>Design</h2>
     </div>
 
-    <div class="pd-preview two">
-      <figure class="pd-shot">
-        <div class="pd-glow">
-          <a class="pd-link" href="#view-preview"
-             aria-label="Enlarge the design preview">
-            <img src="../images/hungryhuskies.png" alt="Hungry Huskies app design">
-          </a>
-        </div>
-      </figure>
+    <div class="fd-canvas gallery">
 
-      <figure class="pd-shot">
-        <div class="pd-glow">
-          <a class="pd-link" href="#view-preview-2"
-             aria-label="Enlarge the second design preview">
-            <img src="../images/hungryhuskies-home.png" alt="Hungry Huskies home screen design">
-          </a>
-        </div>
-      </figure>
+      <div class="fd-gal-row solo">
+        <figure class="fd-gal">
+          <img src="../images/hungryhuskies%201.png" alt="Hungry Huskies — app overview">
+        </figure>
+      </div>
+
+      <div class="fd-gal-row pair">
+        <figure class="fd-gal">
+          <img src="../images/hungryhuskies%202.png" alt="Hungry Huskies — screen 2">
+        </figure>
+        <figure class="fd-gal">
+          <img src="../images/hungryhuskies%203.png" alt="Hungry Huskies — screen 3">
+        </figure>
+      </div>
+
+      <div class="fd-gal-row pair">
+        <figure class="fd-gal">
+          <img src="../images/hungryhuskies%204.png" alt="Hungry Huskies — screen 4">
+        </figure>
+        <figure class="fd-gal">
+          <img src="../images/hungryhuskies%205.png" alt="Hungry Huskies — screen 5">
+        </figure>
+      </div>
+
+      <div class="fd-gal-row pair">
+        <figure class="fd-gal">
+          <img src="../images/hungry%20huskies%206.png" alt="Hungry Huskies — screen 6">
+        </figure>
+        <figure class="fd-gal">
+          <img src="../images/hungryhuskies%207.png" alt="Hungry Huskies — screen 7">
+        </figure>
+      </div>
+
+      <div class="fd-gal-row pair">
+        <figure class="fd-gal">
+          <img src="../images/hungryhuskies%208.png" alt="Hungry Huskies — screen 8">
+        </figure>
+        <figure class="fd-gal">
+          <img src="../images/hungryhuskies%209.png" alt="Hungry Huskies — screen 9">
+        </figure>
+      </div>
+
+      <div class="fd-gal-row pair single">
+        <figure class="fd-gal">
+          <img src="../images/hungry%20huskies%2010.png" alt="Hungry Huskies — screen 10">
+        </figure>
+      </div>
+
     </div>
   </section>
 
-  <!-- 03 THE PROCESS -->
   <section class="pd-section">
     <div class="pd-section-head">
       <p class="pd-num">03</p>
@@ -151,7 +180,6 @@
     </div>
   </section>
 
-  <!-- 04 TAKEAWAYS -->
   <section class="pd-section">
     <div class="pd-section-head">
       <p class="pd-num">04</p>
@@ -215,31 +243,6 @@
         </div>
 
     </footer>
-
-    <!-- LIGHTBOX — pure CSS, driven by the :target pseudo-class. -->
-    <div class="lightbox" id="view-preview">
-      <figure class="lightbox-stage">
-        <img src="../images/hungryhuskies.png" alt="Hungry Huskies app design">
-        <figcaption class="lightbox-cap after">
-          <span class="lightbox-label">Design Preview</span>
-          <span class="lightbox-desc">The full Hungry Huskies design</span>
-        </figcaption>
-      </figure>
-      <a class="lightbox-close" href="#design-preview" aria-label="Close enlarged screenshot">&#10005;</a>
-      <a class="lightbox-backdrop" href="#design-preview" aria-label="Close enlarged screenshot"></a>
-    </div>
-
-    <div class="lightbox" id="view-preview-2">
-      <figure class="lightbox-stage">
-        <img src="../images/hungryhuskies-home.png" alt="Hungry Huskies home screen design">
-        <figcaption class="lightbox-cap after">
-          <span class="lightbox-label">Home Screen</span>
-          <span class="lightbox-desc">The Hungry Huskies home screen</span>
-        </figcaption>
-      </figure>
-      <a class="lightbox-close" href="#design-preview" aria-label="Close enlarged screenshot">&#10005;</a>
-      <a class="lightbox-backdrop" href="#design-preview" aria-label="Close enlarged screenshot"></a>
-    </div>
 
 </body>
 </html>

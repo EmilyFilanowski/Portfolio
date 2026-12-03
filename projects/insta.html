@@ -21,7 +21,9 @@
 <body>
     <nav class="navbar">
       <div class="nav-left">
-     <img src="../images/logo.png" alt="Logo" class="logo" />
+     <a href="../index.html">
+       <img src="../images/logo.png" alt="Logo" class="logo" />
+     </a>
 
      <div class="availability">
         <span class="status-dot"></span>
@@ -41,7 +43,6 @@
 
   <a href="projects.html" class="pd-back">&#8592; Back to Projects</a>
 
-  <!-- HERO -->
   <header class="pd-hero">
     <div class="pd-hero-text">
       <p class="pd-category">UI/UX Design</p>
@@ -57,7 +58,6 @@
         <span class="pd-tag">Figma</span>
       </div>
 
-      <a href="insta-design.html" class="pd-cta"> View Full Design &#8599;</a>
     </div>
 
     <div class="pd-hero-visual">
@@ -65,7 +65,6 @@
     </div>
   </header>
 
-  <!-- 01 PROJECT OVERVIEW -->
   <section class="pd-section">
     <div class="pd-section-head">
       <p class="pd-num">01</p>
@@ -90,7 +89,6 @@
     </div>
   </section>
 
-  <!-- 02 BEFORE & AFTER -->
   <section class="pd-section stacked" id="before-after">
     <div class="pd-section-head">
       <p class="pd-num">02</p>
@@ -118,10 +116,21 @@
     </div>
   </section>
 
-  <!-- 03 THE PROCESS -->
-  <section class="pd-section">
+  <section class="pd-section stacked" id="full-design">
     <div class="pd-section-head">
       <p class="pd-num">03</p>
+      <h2 class="pd-heading">Full<br>Design</h2>
+    </div>
+
+    <div class="fd-canvas">
+      <img src="../images/insta-full-design.png" alt="Instagram redesign — full desktop design">
+      <img src="../images/insta-login.png" alt="Instagram redesign — login screen">
+    </div>
+  </section>
+
+  <section class="pd-section">
+    <div class="pd-section-head">
+      <p class="pd-num">04</p>
       <h2 class="pd-heading">The<br>Process</h2>
     </div>
 
@@ -152,22 +161,16 @@
     </div>
   </section>
 
-  <!-- 04 TAKEAWAYS -->
   <section class="pd-section">
     <div class="pd-section-head">
-      <p class="pd-num">04</p>
+      <p class="pd-num">05</p>
       <h2 class="pd-heading">Takeaways</h2>
     </div>
 
-    <div class="pd-takeaways">
+    <div class="pd-takeaways solo">
       <p>
        This project helped me better understand how visual hierarchy, layout, and consistent branding work together to create a cohesive user experience.It taught me how small design changes can improve the overall look and feel of an existing interface while staying true to the brand's.
       </p>
-
-      <!-- Takeaway image with glow -->
-      <div class="pd-glow">
-        <img src="../images/insta-dm.png" alt="Instagram redesign — direct messages screen">
-      </div>
     </div>
   </section>
 
@@ -222,9 +225,6 @@
 
     </footer>
 
-    <!-- LIGHTBOXES — pure CSS, driven by the :target pseudo-class.
-         Each screenshot links to its own overlay; the "Go back",
-         close and backdrop links point back to the page section. -->
 
     <div class="lightbox" id="view-before">
       <figure class="lightbox-stage">

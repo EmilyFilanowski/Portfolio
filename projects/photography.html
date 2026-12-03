@@ -20,7 +20,9 @@
 <body>
     <nav class="navbar">
       <div class="nav-left">
-     <img src="../images/logo.png" alt="Logo" class="logo" />
+     <a href="../index.html">
+       <img src="../images/logo.png" alt="Logo" class="logo" />
+     </a>
 
      <div class="availability">
         <span class="status-dot"></span>
@@ -40,7 +42,6 @@
 
   <a href="projects.html" class="pd-back">&#8592; Back to Projects</a>
 
-  <!-- HERO -->
   <header class="pd-hero">
     <div class="pd-hero-text">
       <p class="pd-category">Photography</p>
@@ -56,7 +57,6 @@
         <span class="pd-tag">Photoshop</span>
       </div>
 
-      <a href="photography-gallery.html" class="pd-cta">View Full Gallery &#8599;</a>
     </div>
 
     <div class="pd-hero-visual">
@@ -64,7 +64,6 @@
     </div>
   </header>
 
-  <!-- 01 PROJECT OVERVIEW -->
   <section class="pd-section">
     <div class="pd-section-head">
       <p class="pd-num">01</p>
@@ -89,35 +88,50 @@
     </div>
   </section>
 
-  <!-- 02 DESIGN PREVIEW -->
-  <section class="pd-section stacked" id="design-preview">
+  <section class="pd-section stacked" id="full-design">
     <div class="pd-section-head">
       <p class="pd-num">02</p>
-      <h2 class="pd-heading">Design<br>Preview</h2>
+      <h2 class="pd-heading">Full<br>Design</h2>
     </div>
 
-    <div class="pd-preview mixed tall">
-      <figure class="pd-shot">
+    <div class="fd-canvas gallery">
 
-          <a class="pd-link" href="#view-preview"
-             aria-label="Enlarge the design preview">
-            <img src="../images/photoshoot.jpeg" alt="Early 2000s inspired photoshoot">
-          </a>
-               <div class="pd-glow"></div>\
-      </figure>
+      <div class="fd-gal-row solo">
+        <figure class="fd-gal">
+          <img src="../images/photoshoot.jpeg" alt="Creative Photography — opening frame of the series">
+        </figure>
+      </div>
 
-      <figure class="pd-shot">
-        <div class="pd-glow">
-          <a class="pd-link" href="#view-preview-2"
-             aria-label="Enlarge the second design preview">
-            <img src="../images/Photo%205.JPG" alt="Photoshoot — photo 5">
-          </a>
-        </div>
-      </figure>
+      <div class="fd-gal-row">
+        <figure class="fd-gal">
+          <img src="../images/Photo%202.JPG" alt="Creative Photography — frame 2">
+        </figure>
+        <figure class="fd-gal">
+          <img src="../images/Photo%203.JPG" alt="Creative Photography — frame 3">
+        </figure>
+      </div>
+
+      <div class="fd-gal-row">
+        <figure class="fd-gal">
+          <img src="../images/Photo%204.JPG" alt="Creative Photography — frame 4">
+        </figure>
+        <figure class="fd-gal">
+          <img src="../images/Photo%205.JPG" alt="Creative Photography — frame 5">
+        </figure>
+      </div>
+
+      <div class="fd-gal-row">
+        <figure class="fd-gal">
+          <img src="../images/Photo%206.JPG" alt="Creative Photography — frame 6">
+        </figure>
+        <figure class="fd-gal">
+          <img src="../images/Photo%207.JPG" alt="Creative Photography — frame 7">
+        </figure>
+      </div>
+
     </div>
   </section>
 
-  <!-- 03 THE PROCESS -->
   <section class="pd-section">
     <div class="pd-section-head">
       <p class="pd-num">03</p>
@@ -151,7 +165,6 @@
     </div>
   </section>
 
-  <!-- 04 TAKEAWAYS -->
   <section class="pd-section">
     <div class="pd-section-head">
       <p class="pd-num">04</p>
@@ -215,31 +228,6 @@
         </div>
 
     </footer>
-
-    <!-- LIGHTBOX — pure CSS, driven by the :target pseudo-class. -->
-    <div class="lightbox" id="view-preview">
-      <figure class="lightbox-stage">
-        <img src="../images/photoshoot.jpeg" alt="Early 2000s inspired photoshoot">
-        <figcaption class="lightbox-cap after">
-          <span class="lightbox-label">Design Preview</span>
-          <span class="lightbox-desc">A frame from the full gallery</span>
-        </figcaption>
-      </figure>
-      <a class="lightbox-close" href="#design-preview" aria-label="Close enlarged screenshot">&#10005;</a>
-      <a class="lightbox-backdrop" href="#design-preview" aria-label="Close enlarged screenshot"></a>
-    </div>
-
-    <div class="lightbox" id="view-preview-2">
-      <figure class="lightbox-stage">
-        <img src="../images/Photo%205.JPG" alt="Photoshoot — photo 5">
-        <figcaption class="lightbox-cap after">
-          <span class="lightbox-label">Photo 5</span>
-          <span class="lightbox-desc">A frame from the full gallery</span>
-        </figcaption>
-      </figure>
-      <a class="lightbox-close" href="#design-preview" aria-label="Close enlarged screenshot">&#10005;</a>
-      <a class="lightbox-backdrop" href="#design-preview" aria-label="Close enlarged screenshot"></a>
-    </div>
 
 </body>
 </html>

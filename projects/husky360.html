@@ -16,11 +16,39 @@
 
 
     <title>Husky360 | Emily Filanowski</title>
+
+    <style>
+
+      .fd-canvas {
+        max-width: 620px;
+      }
+
+      #full-design .fd-gal {
+        --phone-h: clamp(300px, 42vw, 420px);
+        position: relative;
+        overflow: hidden;
+        height: var(--phone-h);
+        width: calc(var(--phone-h) * 434 / 882);
+        margin: 0 auto;
+      }
+
+      #full-design .fd-gal img {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+        width: auto;
+        height: calc(var(--phone-h) * 1.2585);
+        max-width: none;
+      }
+    </style>
 </head>
 <body>
     <nav class="navbar">
       <div class="nav-left">
-     <img src="../images/logo.png" alt="Logo" class="logo" />
+     <a href="../index.html">
+       <img src="../images/logo.png" alt="Logo" class="logo" />
+     </a>
 
      <div class="availability">
         <span class="status-dot"></span>
@@ -40,7 +68,6 @@
 
   <a href="projects.html" class="pd-back">&#8592; Back to Projects</a>
 
-  <!-- HERO -->
   <header class="pd-hero">
     <div class="pd-hero-text">
       <p class="pd-category">UX/UI Design</p>
@@ -56,7 +83,6 @@
         <span class="pd-tag">Figma</span>
       </div>
 
-      <a href="husky360-design.html" class="pd-cta">View Full Design &#8599;</a>
     </div>
 
     <div class="pd-hero-visual">
@@ -64,7 +90,6 @@
     </div>
   </header>
 
-  <!-- 01 PROJECT OVERVIEW -->
   <section class="pd-section">
     <div class="pd-section-head">
       <p class="pd-num">01</p>
@@ -89,35 +114,77 @@
     </div>
   </section>
 
-  <!-- 02 DESIGN PREVIEW -->
-  <section class="pd-section stacked" id="design-preview">
+  <section class="pd-section stacked" id="full-design">
     <div class="pd-section-head">
       <p class="pd-num">02</p>
-      <h2 class="pd-heading">Design<br>Preview</h2>
+      <h2 class="pd-heading">Full<br>Design</h2>
     </div>
 
-    <div class="pd-preview two">
-      <figure class="pd-shot">
-        <div class="pd-glow">
-          <a class="pd-link" href="#view-preview"
-             aria-label="Enlarge the design preview">
-            <img src="../images/husky360-sign-in.png" alt="Husky360 app sign-in screen design">
-          </a>
-        </div>
-      </figure>
+    <div class="fd-canvas gallery">
 
-      <figure class="pd-shot">
-        <div class="pd-glow">
-          <a class="pd-link" href="#view-preview-2"
-             aria-label="Enlarge the second design preview">
-            <img src="../images/husky360-home.png" alt="Husky360 app home screen design">
-          </a>
-        </div>
-      </figure>
+      <div class="fd-gal-row solo">
+        <figure class="fd-gal">
+          <img src="../images/husky360-design1.png" alt="Husky360 — sign in screen">
+        </figure>
+      </div>
+
+      <div class="fd-gal-row pair">
+        <figure class="fd-gal">
+          <img src="../images/husky360-design2.png" alt="Husky360 — screen 2">
+        </figure>
+        <figure class="fd-gal">
+          <img src="../images/husky360-design3.png" alt="Husky360 — screen 3">
+        </figure>
+      </div>
+
+      <div class="fd-gal-row pair">
+        <figure class="fd-gal">
+          <img src="../images/husky360-design4.png" alt="Husky360 — screen 4">
+        </figure>
+        <figure class="fd-gal">
+          <img src="../images/husky360-design5.png" alt="Husky360 — screen 5">
+        </figure>
+      </div>
+
+      <div class="fd-gal-row pair">
+        <figure class="fd-gal">
+          <img src="../images/husky360-design6.png" alt="Husky360 — screen 6">
+        </figure>
+        <figure class="fd-gal">
+          <img src="../images/husky360-design7.png" alt="Husky360 — screen 7">
+        </figure>
+      </div>
+
+      <div class="fd-gal-row pair">
+        <figure class="fd-gal">
+          <img src="../images/husky360-design8.png" alt="Husky360 — screen 8">
+        </figure>
+        <figure class="fd-gal">
+          <img src="../images/husky360-design9.png" alt="Husky360 — screen 9">
+        </figure>
+      </div>
+
+      <div class="fd-gal-row pair">
+        <figure class="fd-gal">
+          <img src="../images/husky360-design10.png" alt="Husky360 — screen 10">
+        </figure>
+        <figure class="fd-gal">
+          <img src="../images/husky360-design11.png" alt="Husky360 — screen 11">
+        </figure>
+      </div>
+
+      <div class="fd-gal-row pair">
+        <figure class="fd-gal">
+          <img src="../images/husky360-design12.png" alt="Husky360 — screen 12">
+        </figure>
+        <figure class="fd-gal">
+          <img src="../images/husky360-design13.png" alt="Husky360 — screen 13">
+        </figure>
+      </div>
+
     </div>
   </section>
 
-  <!-- 03 THE PROCESS -->
   <section class="pd-section">
     <div class="pd-section-head">
       <p class="pd-num">03</p>
@@ -151,7 +218,6 @@
     </div>
   </section>
 
-  <!-- 04 TAKEAWAYS -->
   <section class="pd-section">
     <div class="pd-section-head">
       <p class="pd-num">04</p>
@@ -215,31 +281,6 @@
         </div>
 
     </footer>
-
-    <!-- LIGHTBOX — pure CSS, driven by the :target pseudo-class. -->
-    <div class="lightbox" id="view-preview">
-      <figure class="lightbox-stage">
-        <img src="../images/husky360-sign-in.png" alt="Husky360 app sign-in screen design">
-        <figcaption class="lightbox-cap after">
-          <span class="lightbox-label">Design Preview</span>
-          <span class="lightbox-desc">The Husky360 sign-in screen</span>
-        </figcaption>
-      </figure>
-      <a class="lightbox-close" href="#design-preview" aria-label="Close enlarged screenshot">&#10005;</a>
-      <a class="lightbox-backdrop" href="#design-preview" aria-label="Close enlarged screenshot"></a>
-    </div>
-
-    <div class="lightbox" id="view-preview-2">
-      <figure class="lightbox-stage">
-        <img src="../images/husky360-home.png" alt="Husky360 app home screen design">
-        <figcaption class="lightbox-cap after">
-          <span class="lightbox-label">Home Screen</span>
-          <span class="lightbox-desc">The Husky360 home screen</span>
-        </figcaption>
-      </figure>
-      <a class="lightbox-close" href="#design-preview" aria-label="Close enlarged screenshot">&#10005;</a>
-      <a class="lightbox-backdrop" href="#design-preview" aria-label="Close enlarged screenshot"></a>
-    </div>
 
 </body>
 </html>
